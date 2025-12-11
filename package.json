@@ -1,0 +1,21 @@
+{
+  "name": "test2jsstoks",
+  "version": "1.0.0",
+  "description": "Yechiel Naftaly Springer Golan 206937625",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/springer2424/test2JSStoks.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/springer2424/test2JSStoks/issues"
+  },
+  "homepage": "https://github.com/springer2424/test2JSStoks#readme"
+}
