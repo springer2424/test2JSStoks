@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/springer2424/test2JSStoks/issues"
   },
-  "homepage": "https://github.com/springer2424/test2JSStoks#readme"
+  "homepage": "https://github.com/springer2424/test2JSStoks#readme",
+  "dependencies": {
+    "analiza-sync": "^1.0.1"
+  }
 }
